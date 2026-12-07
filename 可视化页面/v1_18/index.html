@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>V1.18 算法设计</title><style>body{background:#08131f;color:#deebf2;font:15px/1.8 system-ui;max-width:1000px;margin:30px auto;padding:20px}a{color:#64dbc1}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><a href="../index.html">返回独立项目首页</a><h1>V1.18 星上 GNN 馈电图着色算法设计</h1><p>当前阶段为算法设计与参数配置。</p><p><a href="../../experiments/feeder_v1_18/algorithm_config.json">查看算法参数配置</a></p><pre># V1.18 星上 GNN 馈电图着色算法设计
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>V1.18 算法设计</title><style>body{background:#08131f;color:#deebf2;font:15px/1.8 system-ui;max-width:1000px;margin:30px auto;padding:20px}a{color:#64dbc1}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><a href="../index.html">返回独立项目首页</a><h1>V1.18 星上 GNN 馈电图着色算法设计</h1><p>已提供算法源码与运行说明，训练及评估结果由目标设备运行生成。</p><p><a href="../../V1.18_运行说明.md">目标设备安装与运行说明</a></p><p><a href="../../experiments/feeder_v1_18/algorithm_config.json">查看算法参数配置</a></p><pre># V1.18 星上 GNN 馈电图着色算法设计
 
 第一版在 V1.16 联合场景上学习子信道与功率的选择，使用图着色表达资源关系，使用两层 GNN 评价有限候选动作，再由网关与共享保护预算服务确认可执行方案。主要收益是业务交付，馈电可用性作为代价，聚合 EPFD 采用瞬时硬约束。训练在地面离线进行，星上执行局部推理。
 

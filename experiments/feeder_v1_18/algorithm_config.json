@@ -1,6 +1,6 @@
 {
   "version": "V1.18",
-  "status": "algorithm_design",
+  "status": "source_written_unexecuted",
   "name": "GNN辅助的业务感知馈电图着色",
   "scenario": {
     "reference": "V1.16",
