@@ -1,0 +1,140 @@
+{
+  "version": "V1.18",
+  "status": "algorithm_design",
+  "name": "GNN辅助的业务感知馈电图着色",
+  "scenario": {
+    "reference": "V1.16",
+    "comparison": "V1.17 CTS",
+    "slot_seconds": 10,
+    "gateway_association": "fixed reference association",
+    "channels": 8,
+    "bandwidth_hz": 100000000,
+    "user_uplink_cap_bps": 5000000000,
+    "power_fractions": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "maximum_power_dbw": 12,
+    "off_action": true,
+    "action_count": 25,
+    "background": "retain all reference links as decision nodes and count suspension in fixed-denominator unavailability"
+  },
+  "graph": {
+    "node": "one selected LEO-to-gateway feeder link",
+    "directed_weight": "received interference at victim per unit transmitter power",
+    "reference_frequency_hz": 18200000000,
+    "same_gateway_edges": "all pairs, hard channel exclusivity",
+    "interference_top_k_per_receiver": 16,
+    "edge_union": "incoming top-k union outgoing reverse edges union same-gateway edges",
+    "evaluation": "full aggregate physical interference including omitted graph edges"
+  },
+  "gnn": {
+    "message_passing_layers": 2,
+    "hidden_dimension": 32,
+    "aggregation": "directed mean messages with edge features",
+    "node_feature_groups": [
+      "current admitted traffic normalized by 5Gbps",
+      "current desired-link gains for 8 channels",
+      "last acknowledged action and last measured interference",
+      "8 per-channel maximum normalized GSO contribution coefficients",
+      "current own gateway resource summary",
+      "receiver noise and channel state age"
+    ],
+    "edge_features": [
+      "log normalized interference gain",
+      "same_gateway_flag",
+      "last_acknowledged_neighbor_power_fraction",
+      "neighbor_state_age_seconds"
+    ],
+    "action_head_dimension": 25,
+    "priority": "best non-off action score minus off score",
+    "online_training": false
+  },
+  "execution": {
+    "architecture": "onboard local GNN inference plus gateway arbitration and shared GSO budget reservations",
+    "feedback_default_delay_slots": 1,
+    "neighbor_exchange_rounds": 2,
+    "gnn_weight_quantization": "float32 first prototype",
+    "decoder": "start off; reserve channels and linear GSO budgets in score priority order; accept feasible action",
+    "refinement_passes": 2,
+    "refinement_actions": [
+      "power step",
+      "station-local atomic color swap",
+      "resume suspended link"
+    ],
+    "epfd_budget_margin_fraction": 0.05,
+    "missing_ack": "off",
+    "timeout": "execute acknowledged feasible subset and count its traffic deficit",
+    "accounting": [
+      "onboard inference",
+      "gateway scheduling",
+      "protection reservations",
+      "communications",
+      "model update",
+      "physical model evaluation"
+    ],
+    "service_time": "slot_seconds minus measured decision/communication/transition time; execute at acknowledged activation time",
+    "feedback_expiry": "expire unacknowledged emission rights at the slot boundary"
+  },
+  "objective": {
+    "delivered_business_fraction": 1.0,
+    "fixed_denominator_link_unavailability_penalty": 0.2,
+    "switching_fraction_penalty": 0.01,
+    "gnn_reward_source": "full physical model",
+    "constraints": [
+      "same gateway channel exclusivity",
+      "one channel per active satellite",
+      "linear aggregate GSO EPFD budgets"
+    ],
+    "inactive_link_rule": "counts as unavailable in fixed-reference denominator",
+    "legacy_failure_rule": "I/N>-12.2dB over transmitting links; empty transmitting set is null"
+  },
+  "protection": {
+    "gso_receivers": 1,
+    "diameters_m": [
+      1,
+      2,
+      5
+    ],
+    "windows": 30,
+    "conditions": 90,
+    "reference_limits_dbw_m2": {
+      "40000": -164,
+      "1000000": -150
+    },
+    "budget_units": "linear W/m2",
+    "guarantee_scope": "current modeled coefficients and sampled reference conditions with acknowledged reservations"
+  },
+  "training": {
+    "initialization": "CTS teacher action imitation using actual frequency-indexed channel features",
+    "cts_teacher_scope": "channel head warm start",
+    "power_and_priority_training": "offline contextual policy gradient through sampled actions and deterministic constrained decoder",
+    "reward": "delivered_fraction - 0.2*fixed_reference_unavailability - 0.01*switching_fraction",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "gradient_clip_norm": 1.0,
+    "seed": 20261207,
+    "data_policy": "split contiguous orbit time blocks before fitting normalization or teacher labels; use disjoint load seeds and temporal guard bands",
+    "minimum_time_guard_seconds": 600,
+    "frozen_test_reference": "existing V1.16 two-hour trace",
+    "validation_selection": "feasibility first, then mean reward",
+    "policy_gradient_log_probability": "sampled action ranking and sampled node priority order",
+    "priority_sampling": "Plackett-Luce during training; deterministic score order during evaluation"
+  },
+  "comparisons": [
+    "V1.16 original assignment",
+    "V1.17 CTS channel-only",
+    "CTS scores plus identical power/protection decoder",
+    "GNN scores plus identical power/protection decoder"
+  ],
+  "reporting": [
+    "legacy feeder interference failure rate",
+    "fixed-reference unavailability including suspended links",
+    "transmission ratio",
+    "business satisfaction",
+    "EPFD violations and peak ratio",
+    "decision time p50 p95 maximum and missed deadlines",
+    "message bytes per slot and per satellite"
+  ]
+}

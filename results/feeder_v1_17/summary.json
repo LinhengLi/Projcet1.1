@@ -1,0 +1,14 @@
+{
+  "frames": 720,
+  "link_samples": 880635,
+  "baseline_failed": 13547,
+  "cts_failed": 1599,
+  "baseline_failure_rate": 0.015383217791707121,
+  "cts_failure_rate": 0.0018157352365054762,
+  "relative_reduction": 0.8819664870451023,
+  "improved_frames": 720,
+  "worsened_frames": 0,
+  "seed_rule": "20261202 + absolute frame",
+  "source": "V1.13 CTS, 64 initials/8 candidates/180 iterations/24 sampled moves/tabu12",
+  "seconds_total": 1391.8229002018925
+}

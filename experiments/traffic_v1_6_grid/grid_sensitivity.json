@@ -1,0 +1,135 @@
+{
+  "scope": "12 orbit snapshots; baseline population-weighted demand only; same source, study bounds and HEA rule; 0.125-degree grid is a comparison reference",
+  "metric": "sum_s(abs(load_coarse-load_reference))/(2*total_demand), including UNASSIGNED as one category",
+  "grid_cell_counts": {
+    "0.5": 16,
+    "0.25": 64,
+    "0.125": 256
+  },
+  "population_totals": {
+    "0.5": 12680285.561304124,
+    "0.25": 12680285.561304122,
+    "0.125": 12680285.561304122
+  },
+  "mean_mapping_difference": {
+    "0.5": 0.0930828570253505,
+    "0.25": 0.04990086841612116,
+    "0.125": 0.0
+  },
+  "max_mapping_difference": {
+    "0.5": 0.23642119359113226,
+    "0.25": 0.15115067372679802,
+    "0.125": 0.0
+  },
+  "demand_strength_sensitivity": {
+    "combined_mbps_per_person": [
+      0.0005,
+      0.002,
+      0.008
+    ],
+    "relative_to_default": [
+      0.25,
+      1,
+      4
+    ],
+    "interpretation": "Multiplying all demand and burst amplitudes scales arrival bits linearly; feeder satisfaction requires a later capacity experiment"
+  },
+  "snapshots": [
+    {
+      "time_utc": "2026-11-14T00:00:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.04140402553245217,
+        "0.25": 0.03504751040370674,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T00:10:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.13673936145321702,
+        "0.25": 0.121574593905244,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T00:20:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.060237188429912186,
+        "0.25": 0.0057741932596346605,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T00:30:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.0005665176854013392,
+        "0.25": 0.0002936912804539988,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T00:40:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.09879646135469163,
+        "0.25": 0.09670034221877631,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T00:50:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.028090558750951115,
+        "0.25": 0.010959714692584029,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T01:00:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.18285619725349977,
+        "0.25": 0.15115067372679802,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T01:10:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.0973967305916568,
+        "0.25": 0.03511816457699993,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T01:20:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.027315840026897138,
+        "0.25": 0.012526245611643404,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T01:30:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.1432400493952475,
+        "0.25": 0.023441787541122614,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T01:40:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.06393016023914706,
+        "0.25": 0.05952784356884089,
+        "0.125": 0.0
+      }
+    },
+    {
+      "time_utc": "2026-11-14T01:50:00+00:00",
+      "satellite_load_total_variation_vs_0p125": {
+        "0.5": 0.23642119359113226,
+        "0.25": 0.046695660207649335,
+        "0.125": 0.0
+      }
+    }
+  ]
+}

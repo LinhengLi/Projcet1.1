@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "frames": 720,
+  "independent_full_matrix_frames": [
+    0,
+    120,
+    360,
+    719
+  ],
+  "reference_move_cases": 12,
+  "hashes": {
+    "scripts\\run_cts_v1_17.py": "0e7238edb40e83d918d7b832b36db8b8f600eb5f5440735914c4c98cbb1923b7",
+    "scripts\\run_feeder_v1_12_cts.py": "55eb0f1df769a96951d904421c5e399425be412c5f444a98c90d48acd0837816",
+    "\u53ef\u89c6\u5316\u9875\u9762\\v1_16\\combined-data.js": "19849d7aa15459acac8fcb9b59b712f770bcd31e4bf90f79f74bbc33b7f5e4e9",
+    "\u53ef\u89c6\u5316\u9875\u9762\\v1_17\\combined-data.js": "c2ceaee6758d8e2f705997372c23142aeb23ac8ff0e53faa3c72eae52eb369bc"
+  }
+}

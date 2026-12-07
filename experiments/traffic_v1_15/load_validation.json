@@ -1,0 +1,56 @@
+{
+  "regions": {
+    "CA_example": {
+      "normal_all_active_median_gbps": 0.32660160145460887,
+      "normal_dominant_p10_p50_p90_gbps": [
+        0.4121348702399321,
+        0.65,
+        0.8720440858946151
+      ],
+      "burst_dominant_p10_p50_p90_max_gbps": [
+        1.2328423291177706,
+        1.4999999999996496,
+        2.0459820907667847,
+        2.046151153804358
+      ]
+    },
+    "FR_example": {
+      "normal_all_active_median_gbps": 0.3698385653946163,
+      "normal_dominant_p10_p50_p90_gbps": [
+        0.42054778705802515,
+        0.6500000000000001,
+        0.7151383202776954
+      ],
+      "burst_dominant_p10_p50_p90_max_gbps": null
+    },
+    "JP_example": {
+      "normal_all_active_median_gbps": 0.34830302984591005,
+      "normal_dominant_p10_p50_p90_gbps": [
+        0.40097901297481636,
+        0.65,
+        0.9461047487678679
+      ],
+      "burst_dominant_p10_p50_p90_max_gbps": null
+    },
+    "TX_example": {
+      "normal_all_active_median_gbps": 0.3508095958062004,
+      "normal_dominant_p10_p50_p90_gbps": [
+        0.39059106364445906,
+        0.6500000000000001,
+        0.9310042909172068
+      ],
+      "burst_dominant_p10_p50_p90_max_gbps": [
+        1.061151013998136,
+        1.7500000000000093,
+        1.920359213786725,
+        1.927979454267687
+      ]
+    }
+  },
+  "frames": 720,
+  "weighted_satisfaction": 0.6316358035125277,
+  "mean_offered_gbps": 3.207628144893996,
+  "mean_delivered_gbps": 2.026052780669518,
+  "maximum_satellite_load_gbps": 2.046151153804358,
+  "status": "passed"
+}

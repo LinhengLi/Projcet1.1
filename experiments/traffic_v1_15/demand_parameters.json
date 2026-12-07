@@ -1,0 +1,26 @@
+{
+  "target_normal_dominant_gbps": 0.65,
+  "target_burst_dominant_gbps": {
+    "CA_example": 1.5,
+    "TX_example": 1.75
+  },
+  "definition": "Each region dominant HEA satellite per slot; median of non-event/event slots. Fixed regional generation multipliers, no per-satellite shaping.",
+  "regions": {
+    "CA_example": {
+      "base_multiplier": 0.2741895708852439,
+      "burst_multiplier": 0.9905958330169717
+    },
+    "FR_example": {
+      "base_multiplier": 0.47121880267652105,
+      "burst_multiplier": 1.0
+    },
+    "JP_example": {
+      "base_multiplier": 0.036349787090156724,
+      "burst_multiplier": 1.0
+    },
+    "TX_example": {
+      "base_multiplier": 20.649684955764254,
+      "burst_multiplier": 18.03599521178123
+    }
+  }
+}

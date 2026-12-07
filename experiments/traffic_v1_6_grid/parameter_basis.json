@@ -1,0 +1,109 @@
+{
+  "paper": {
+    "title": "Traffic Simulator for Multibeam Satellite Communication Systems (2020)",
+    "url": "https://arxiv.org/html/2007.07148v1",
+    "sections": "II-A, II-C, Algorithm 1, IV",
+    "transferred": "Georeferenced population-weighted demand aggregated to serving resources",
+    "adaptation": "WorldPop replaces SEDAC input; explicit geographic cells use center-point HEA to LEO; population and terminal activity are separate quantities"
+  },
+  "parameters": [
+    {
+      "name": "population",
+      "value": "per-cell source pixel sum",
+      "unit": "people",
+      "basis": "WorldPop 2020 UN-adjusted 30 arc-second count estimates",
+      "source": "https://hub.worldpop.org/geodata/listing?id=75",
+      "type": "public modelled data"
+    },
+    {
+      "name": "grid_step_deg",
+      "value": 0.25,
+      "unit": "degree",
+      "basis": "computational resolution assumption",
+      "sensitivity": [
+        0.5,
+        0.25,
+        0.125
+      ],
+      "type": "research assumption"
+    },
+    {
+      "name": "terminals_per_person",
+      "value": 0.01,
+      "unit": "terminal/person",
+      "basis": "retained illustrative conversion, no measured subscriber calibration",
+      "type": "research assumption"
+    },
+    {
+      "name": "active_fraction",
+      "value": 0.1,
+      "unit": "fraction",
+      "basis": "retained illustrative concurrency",
+      "type": "research assumption"
+    },
+    {
+      "name": "user_ul_mbps",
+      "value": 2,
+      "unit": "Mbps/active terminal",
+      "basis": "retained illustrative offered upload rate",
+      "type": "research assumption"
+    },
+    {
+      "name": "combined_population_rate",
+      "value": 0.002,
+      "unit": "Mbps/person",
+      "basis": ".01*.1*2, product not separately identifiable from aggregate demand",
+      "sensitivity": [
+        0.0005,
+        0.002,
+        0.008
+      ],
+      "type": "research assumption"
+    },
+    {
+      "name": "hourly_profile",
+      "value": [
+        0.6,
+        0.5,
+        0.4,
+        0.35,
+        0.35,
+        0.4,
+        0.55,
+        0.75,
+        0.9,
+        0.95,
+        1,
+        1,
+        1.05,
+        1,
+        0.95,
+        1,
+        1.1,
+        1.3,
+        1.5,
+        1.7,
+        1.8,
+        1.6,
+        1.2,
+        0.8
+      ],
+      "basis": "synthetic normalized local-hour curve, not a measured 2020-paper profile",
+      "type": "research assumption"
+    },
+    {
+      "name": "burst",
+      "value": "CA northeast quarter +3x initial baseline for125s; TX northeast quarter +2x for300s",
+      "basis": "spatially bounded synthetic stress events, rectangular additive rate frozen at event start",
+      "type": "research assumption"
+    },
+    {
+      "name": "user_min_elevation_deg",
+      "value": 25,
+      "unit": "degree",
+      "basis": "existing geometric simulation mask, not validated user beam coverage",
+      "type": "research assumption"
+    }
+  ],
+  "interpretation": "Spatial population is evidence-based. Absolute offered demand remains a parameterized scenario pending subscriber/activity/upload calibration."
+}

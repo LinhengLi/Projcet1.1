@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V1.14 · 模块化建模</title>
+<link rel="stylesheet" href="dashboard.css">
+<style>
+:root{color-scheme:dark;--ink:#e6eef5;--muted:#a1b6c6;--line:#304658;--panel:#142634;--accent:#64dbc1}
+*{box-sizing:border-box}body{margin:0;background:#0a1824;color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1200px;margin:auto;padding:30px 20px 60px}a{color:var(--accent)}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(28px,5vw,48px)}h2{font-size:22px}p{color:var(--muted)}
+header{padding:28px 0 12px}.module{color:var(--accent);font-weight:700}.panel{margin-top:18px;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.controls,.stats,.legend{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.stats>div{flex:1 1 185px;padding:10px 12px;background:#0d1d29;border-radius:8px}.stats strong{display:block;font-size:21px}
+button,select{font:inherit;border:1px solid #486577;border-radius:6px;padding:5px 10px;background:#0d1d29;color:var(--ink)}label{display:inline-flex;gap:8px;align-items:center}input[type=range]{width:100%;accent-color:var(--accent)}
+.legend{font-size:14px;margin:12px 0}.model-series{color:var(--accent)}canvas{display:block;width:100%;height:245px}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--line);padding:7px 10px;white-space:nowrap}th:first-child,td:first-child{text-align:left}.over{color:#ff9da2}#status:empty{display:none}
+</style>
+<script defer src="feeder-data.js"></script>
+<script defer src="globe-data.js"></script>
+<script defer src="earth-texture.js"></script>
+<script defer src="globe.js"></script>
+<script defer src="feeder.js"></script>
+</head>
+<body><main>
+<div class="masthead"><a href="../index.html">研究可视化 / V1.14</a><h1>Starlink 馈电态势</h1><span>模块化建模 · 馈电模块</span></div>
+<p role="status" id="status">正在读取仿真数据…</p>
+<div id="replay" hidden>
+<div class="stats" id="stats"></div>
+<div class="workspace">
+<aside class="panel parameters"><h2>场景与资源</h2><p id="scenario">Starlink LEO → Starlink 网关下行</p><dl><dt>接收天线 / 网关</dt><dd>8 副</dd><dt>可用子信道 / 网关</dt><dd>8 个 × 100 MHz</dd><dt>单星关联资源</dt><dd>1 座网关 · 1 个子信道</dd><dt>最低仰角</dt><dd>40°</dd><dt>选型策略</dt><dd>最大仰角优先</dd><dt>仿真时间</dt><dd>2 小时 · 10 s 时隙</dd></dl><h2>GSO 保护链路</h2><p id="receiver"></p><p>场景与几何沿用 <a href="../v1_5/index.html">V1.5 冻结基准</a>。</p><p>地球显示当前时隙参与馈电的活动卫星，GSO 使用真实高度。</p></aside>
+<section class="earth-panel"><div class="earth-heading"><h2>三维馈电场景</h2><button id="reset-view">复位视角</button></div><canvas id="globe" aria-label="可旋转缩放的三维地球、活动卫星和馈电关联"></canvas><div class="globe-tools"><label><input type="checkbox" id="show-satellites" checked>活动卫星</label><label><input type="checkbox" id="show-gateways" checked>网关</label><label><input type="checkbox" id="show-links" checked>馈电连线</label><label><input type="checkbox" id="show-gso" checked>GSO</label></div><p id="globe-summary"></p><div class="earth-legend"><span>● Starlink</span><span>● 网关</span><span>● GSO</span><span>拖动旋转 · 滚轮缩放</span></div></section>
+<aside class="panel channel-panel"><h2>子信道占用与失效</h2><p>当前时隙 · 活动 / 失效链路</p><div class="scroll"><table><thead><tr><th>子信道中心</th><th>活动 / 失效</th></tr></thead><tbody id="channels"></tbody></table></div><p>同站子信道互斥，跨站复用。</p></aside>
+</div>
+<section class="panel" aria-labelledby="time-title">
+<h2 id="time-title">两小时时隙回放</h2>
+<div class="controls"><button id="play" type="button">播放</button><output id="time" for="slot"></output></div>
+<input aria-label="选择时隙" type="range" id="slot" min="0" value="0">
+
+</section><div class="analytics"><section class="panel" aria-labelledby="cochannel">
+<h2 id="cochannel">馈电同频干扰建模</h2>
+<p>采用 V1.5 网关内无放回随机分频，跨网关同频复用。</p>
+<p>馈电失效率为 I/N &gt; −12.2 dB 的活动链路数除以活动链路总数。两小时汇总按链路样本加权。</p>
+<div class="legend"><span class="model-series">● 馈电建模结果</span></div>
+<canvas id="lf" role="img" aria-label="两小时馈电失效率曲线，单位百分比"></canvas>
+
+</section><section class="panel" aria-labelledby="epfd-title">
+<h2 id="epfd-title">GSO EPFD 窗口</h2>
+<div class="controls"><label>参考接收口径 <select id="diameter"></select> m</label><label>参考带宽 <select id="band"><option value="40000">40 kHz</option><option value="1000000">1 MHz</option></select></label><label>频率窗口 <select id="window"></select></label></div>
+<p id="epfd-now"></p><p id="epfd-exceedance"></p>
+<div class="legend"><span class="model-series">● 馈电建模结果</span><span class="over">┄ V1.5 单系统瞬时参考线</span></div>
+<canvas id="epfd" role="img" aria-label="所选频率窗口的两小时 EPFD 曲线，单位 dB(W/m²)"></canvas>
+<div class="scroll"><table><thead><tr><th>当前时隙频率窗口</th><th>EPFD</th></tr></thead><tbody id="windows"></tbody></table></div>
+<p>单位 dB(W/m²)。参考线沿用 V1.5 的 Article 22 表 22-1B 瞬时参考值。EPFD 基于离散时隙及中心、边界采样窗口，用于研究场景比较。</p>
+</section></div>
+</div></main></body></html>

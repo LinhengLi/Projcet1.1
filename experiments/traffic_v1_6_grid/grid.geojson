@@ -1,0 +1,3333 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.0,
+              34.0
+            ],
+            [
+              -117.75,
+              34.0
+            ],
+            [
+              -117.75,
+              34.25
+            ],
+            [
+              -118.0,
+              34.25
+            ],
+            [
+              -118.0,
+              34.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R00_C00",
+        "latitude_deg": 34.125,
+        "longitude_deg": -117.875,
+        "population": 754293.3567951205,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -118.0,
+        "south_deg": 34.0,
+        "east_deg": -117.75,
+        "north_deg": 34.25,
+        "area_km2": 639.5442191716309,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.062305252240666,
+        "height_km": 27.731161618018362,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.75,
+              34.0
+            ],
+            [
+              -117.5,
+              34.0
+            ],
+            [
+              -117.5,
+              34.25
+            ],
+            [
+              -117.75,
+              34.25
+            ],
+            [
+              -117.75,
+              34.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R00_C01",
+        "latitude_deg": 34.125,
+        "longitude_deg": -117.625,
+        "population": 733209.8651279286,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.75,
+        "south_deg": 34.0,
+        "east_deg": -117.5,
+        "north_deg": 34.25,
+        "area_km2": 639.5442191716309,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.062305252240666,
+        "height_km": 27.731161618018362,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.5,
+              34.0
+            ],
+            [
+              -117.25,
+              34.0
+            ],
+            [
+              -117.25,
+              34.25
+            ],
+            [
+              -117.5,
+              34.25
+            ],
+            [
+              -117.5,
+              34.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R00_C02",
+        "latitude_deg": 34.125,
+        "longitude_deg": -117.375,
+        "population": 798721.2072087952,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.5,
+        "south_deg": 34.0,
+        "east_deg": -117.25,
+        "north_deg": 34.25,
+        "area_km2": 639.5442191716309,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.062305252240666,
+        "height_km": 27.731161618018362,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.25,
+              34.0
+            ],
+            [
+              -117.0,
+              34.0
+            ],
+            [
+              -117.0,
+              34.25
+            ],
+            [
+              -117.25,
+              34.25
+            ],
+            [
+              -117.25,
+              34.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R00_C03",
+        "latitude_deg": 34.125,
+        "longitude_deg": -117.125,
+        "population": 271114.17748681764,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.25,
+        "south_deg": 34.0,
+        "east_deg": -117.0,
+        "north_deg": 34.25,
+        "area_km2": 639.5442191716309,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.062305252240666,
+        "height_km": 27.731161618018362,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.0,
+              34.25
+            ],
+            [
+              -117.75,
+              34.25
+            ],
+            [
+              -117.75,
+              34.5
+            ],
+            [
+              -118.0,
+              34.5
+            ],
+            [
+              -118.0,
+              34.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R01_C00",
+        "latitude_deg": 34.375,
+        "longitude_deg": -117.875,
+        "population": 2653.2155507576726,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -118.0,
+        "south_deg": 34.25,
+        "east_deg": -117.75,
+        "north_deg": 34.5,
+        "area_km2": 637.6817454797516,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.99420445101795,
+        "height_km": 27.73229452163566,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.75,
+              34.25
+            ],
+            [
+              -117.5,
+              34.25
+            ],
+            [
+              -117.5,
+              34.5
+            ],
+            [
+              -117.75,
+              34.5
+            ],
+            [
+              -117.75,
+              34.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R01_C01",
+        "latitude_deg": 34.375,
+        "longitude_deg": -117.625,
+        "population": 27721.77565210047,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.75,
+        "south_deg": 34.25,
+        "east_deg": -117.5,
+        "north_deg": 34.5,
+        "area_km2": 637.6817454797516,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.99420445101795,
+        "height_km": 27.73229452163566,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.5,
+              34.25
+            ],
+            [
+              -117.25,
+              34.25
+            ],
+            [
+              -117.25,
+              34.5
+            ],
+            [
+              -117.5,
+              34.5
+            ],
+            [
+              -117.5,
+              34.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R01_C02",
+        "latitude_deg": 34.375,
+        "longitude_deg": -117.375,
+        "population": 197989.19890806574,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.5,
+        "south_deg": 34.25,
+        "east_deg": -117.25,
+        "north_deg": 34.5,
+        "area_km2": 637.6817454797516,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.99420445101795,
+        "height_km": 27.73229452163566,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.25,
+              34.25
+            ],
+            [
+              -117.0,
+              34.25
+            ],
+            [
+              -117.0,
+              34.5
+            ],
+            [
+              -117.25,
+              34.5
+            ],
+            [
+              -117.25,
+              34.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R01_C03",
+        "latitude_deg": 34.375,
+        "longitude_deg": -117.125,
+        "population": 57680.855564969,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.25,
+        "south_deg": 34.25,
+        "east_deg": -117.0,
+        "north_deg": 34.5,
+        "area_km2": 637.6817454797516,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.99420445101795,
+        "height_km": 27.73229452163566,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.0,
+              34.5
+            ],
+            [
+              -117.75,
+              34.5
+            ],
+            [
+              -117.75,
+              34.75
+            ],
+            [
+              -118.0,
+              34.75
+            ],
+            [
+              -118.0,
+              34.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R02_C00",
+        "latitude_deg": 34.625,
+        "longitude_deg": -117.875,
+        "population": 28238.73116363954,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -118.0,
+        "south_deg": 34.5,
+        "east_deg": -117.75,
+        "north_deg": 34.75,
+        "area_km2": 635.8070444944916,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.92566507830984,
+        "height_km": 27.733431353976016,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.75,
+              34.5
+            ],
+            [
+              -117.5,
+              34.5
+            ],
+            [
+              -117.5,
+              34.75
+            ],
+            [
+              -117.75,
+              34.75
+            ],
+            [
+              -117.75,
+              34.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R02_C01",
+        "latitude_deg": 34.625,
+        "longitude_deg": -117.625,
+        "population": 2897.958860901811,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.75,
+        "south_deg": 34.5,
+        "east_deg": -117.5,
+        "north_deg": 34.75,
+        "area_km2": 635.8070444944916,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.92566507830984,
+        "height_km": 27.733431353976016,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.5,
+              34.5
+            ],
+            [
+              -117.25,
+              34.5
+            ],
+            [
+              -117.25,
+              34.75
+            ],
+            [
+              -117.5,
+              34.75
+            ],
+            [
+              -117.5,
+              34.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R02_C02",
+        "latitude_deg": 34.625,
+        "longitude_deg": -117.375,
+        "population": 118643.16508592309,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.5,
+        "south_deg": 34.5,
+        "east_deg": -117.25,
+        "north_deg": 34.75,
+        "area_km2": 635.8070444944916,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.92566507830984,
+        "height_km": 27.733431353976016,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.25,
+              34.5
+            ],
+            [
+              -117.0,
+              34.5
+            ],
+            [
+              -117.0,
+              34.75
+            ],
+            [
+              -117.25,
+              34.75
+            ],
+            [
+              -117.25,
+              34.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R02_C03",
+        "latitude_deg": 34.625,
+        "longitude_deg": -117.125,
+        "population": 34930.639990061405,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.25,
+        "south_deg": 34.5,
+        "east_deg": -117.0,
+        "north_deg": 34.75,
+        "area_km2": 635.8070444944916,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.92566507830984,
+        "height_km": 27.733431353976016,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -118.0,
+              34.75
+            ],
+            [
+              -117.75,
+              34.75
+            ],
+            [
+              -117.75,
+              35.0
+            ],
+            [
+              -118.0,
+              35.0
+            ],
+            [
+              -118.0,
+              34.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R03_C00",
+        "latitude_deg": 34.875,
+        "longitude_deg": -117.875,
+        "population": 2890.6688959416433,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -118.0,
+        "south_deg": 34.75,
+        "east_deg": -117.75,
+        "north_deg": 35.0,
+        "area_km2": 633.920146888382,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.856688393740793,
+        "height_km": 27.734572029249463,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.75,
+              34.75
+            ],
+            [
+              -117.5,
+              34.75
+            ],
+            [
+              -117.5,
+              35.0
+            ],
+            [
+              -117.75,
+              35.0
+            ],
+            [
+              -117.75,
+              34.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R03_C01",
+        "latitude_deg": 34.875,
+        "longitude_deg": -117.625,
+        "population": 484.3082221610293,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.75,
+        "south_deg": 34.75,
+        "east_deg": -117.5,
+        "north_deg": 35.0,
+        "area_km2": 633.920146888382,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.856688393740793,
+        "height_km": 27.734572029249463,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.5,
+              34.75
+            ],
+            [
+              -117.25,
+              34.75
+            ],
+            [
+              -117.25,
+              35.0
+            ],
+            [
+              -117.5,
+              35.0
+            ],
+            [
+              -117.5,
+              34.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R03_C02",
+        "latitude_deg": 34.875,
+        "longitude_deg": -117.375,
+        "population": 2713.5905309501663,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.5,
+        "south_deg": 34.75,
+        "east_deg": -117.25,
+        "north_deg": 35.0,
+        "area_km2": 633.920146888382,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.856688393740793,
+        "height_km": 27.734572029249463,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -117.25,
+              34.75
+            ],
+            [
+              -117.0,
+              34.75
+            ],
+            [
+              -117.0,
+              35.0
+            ],
+            [
+              -117.25,
+              35.0
+            ],
+            [
+              -117.25,
+              34.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "CA_example_R03_C03",
+        "latitude_deg": 34.875,
+        "longitude_deg": -117.125,
+        "population": 34184.32623508317,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Los_Angeles",
+        "profile_id": "residential",
+        "study_area_id": "CA_example",
+        "west_deg": -117.25,
+        "south_deg": 34.75,
+        "east_deg": -117.0,
+        "north_deg": 35.0,
+        "area_km2": 633.920146888382,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.856688393740793,
+        "height_km": 27.734572029249463,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.5,
+              30.5
+            ],
+            [
+              -99.25,
+              30.5
+            ],
+            [
+              -99.25,
+              30.75
+            ],
+            [
+              -99.5,
+              30.75
+            ],
+            [
+              -99.5,
+              30.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R00_C00",
+        "latitude_deg": 30.625,
+        "longitude_deg": -99.375,
+        "population": 242.3486389468637,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.5,
+        "south_deg": 30.5,
+        "east_deg": -99.25,
+        "north_deg": 30.75,
+        "area_km2": 664.3183939450073,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.968981357849213,
+        "height_km": 27.715760737679627,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.25,
+              30.5
+            ],
+            [
+              -99.0,
+              30.5
+            ],
+            [
+              -99.0,
+              30.75
+            ],
+            [
+              -99.25,
+              30.75
+            ],
+            [
+              -99.25,
+              30.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R00_C01",
+        "latitude_deg": 30.625,
+        "longitude_deg": -99.125,
+        "population": 1949.5033117663895,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.25,
+        "south_deg": 30.5,
+        "east_deg": -99.0,
+        "north_deg": 30.75,
+        "area_km2": 664.3183939450073,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.968981357849213,
+        "height_km": 27.715760737679627,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.0,
+              30.5
+            ],
+            [
+              -98.75,
+              30.5
+            ],
+            [
+              -98.75,
+              30.75
+            ],
+            [
+              -99.0,
+              30.75
+            ],
+            [
+              -99.0,
+              30.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R00_C02",
+        "latitude_deg": 30.625,
+        "longitude_deg": -98.875,
+        "population": 686.798038294033,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.0,
+        "south_deg": 30.5,
+        "east_deg": -98.75,
+        "north_deg": 30.75,
+        "area_km2": 664.3183939450073,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.968981357849213,
+        "height_km": 27.715760737679627,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -98.75,
+              30.5
+            ],
+            [
+              -98.5,
+              30.5
+            ],
+            [
+              -98.5,
+              30.75
+            ],
+            [
+              -98.75,
+              30.75
+            ],
+            [
+              -98.75,
+              30.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R00_C03",
+        "latitude_deg": 30.625,
+        "longitude_deg": -98.625,
+        "population": 2684.113465329673,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -98.75,
+        "south_deg": 30.5,
+        "east_deg": -98.5,
+        "north_deg": 30.75,
+        "area_km2": 664.3183939450073,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.968981357849213,
+        "height_km": 27.715760737679627,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.5,
+              30.75
+            ],
+            [
+              -99.25,
+              30.75
+            ],
+            [
+              -99.25,
+              31.0
+            ],
+            [
+              -99.5,
+              31.0
+            ],
+            [
+              -99.5,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R01_C00",
+        "latitude_deg": 30.875,
+        "longitude_deg": -99.375,
+        "population": 501.74780482569486,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.5,
+        "south_deg": 30.75,
+        "east_deg": -99.25,
+        "north_deg": 31.0,
+        "area_km2": 662.6301853220062,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.907148039664197,
+        "height_km": 27.7168298187658,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.25,
+              30.75
+            ],
+            [
+              -99.0,
+              30.75
+            ],
+            [
+              -99.0,
+              31.0
+            ],
+            [
+              -99.25,
+              31.0
+            ],
+            [
+              -99.25,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R01_C01",
+        "latitude_deg": 30.875,
+        "longitude_deg": -99.125,
+        "population": 1521.4119165192042,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.25,
+        "south_deg": 30.75,
+        "east_deg": -99.0,
+        "north_deg": 31.0,
+        "area_km2": 662.6301853220062,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.907148039664197,
+        "height_km": 27.7168298187658,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.0,
+              30.75
+            ],
+            [
+              -98.75,
+              30.75
+            ],
+            [
+              -98.75,
+              31.0
+            ],
+            [
+              -99.0,
+              31.0
+            ],
+            [
+              -99.0,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R01_C02",
+        "latitude_deg": 30.875,
+        "longitude_deg": -98.875,
+        "population": 644.7742131452571,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.0,
+        "south_deg": 30.75,
+        "east_deg": -98.75,
+        "north_deg": 31.0,
+        "area_km2": 662.6301853220062,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.907148039664197,
+        "height_km": 27.7168298187658,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -98.75,
+              30.75
+            ],
+            [
+              -98.5,
+              30.75
+            ],
+            [
+              -98.5,
+              31.0
+            ],
+            [
+              -98.75,
+              31.0
+            ],
+            [
+              -98.75,
+              30.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R01_C03",
+        "latitude_deg": 30.875,
+        "longitude_deg": -98.625,
+        "population": 2725.4552951012324,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -98.75,
+        "south_deg": 30.75,
+        "east_deg": -98.5,
+        "north_deg": 31.0,
+        "area_km2": 662.6301853220062,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.907148039664197,
+        "height_km": 27.7168298187658,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.5,
+              31.0
+            ],
+            [
+              -99.25,
+              31.0
+            ],
+            [
+              -99.25,
+              31.25
+            ],
+            [
+              -99.5,
+              31.25
+            ],
+            [
+              -99.5,
+              31.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R02_C00",
+        "latitude_deg": 31.125,
+        "longitude_deg": -99.375,
+        "population": 6734.850843054194,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.5,
+        "south_deg": 31.0,
+        "east_deg": -99.25,
+        "north_deg": 31.25,
+        "area_km2": 660.9293457648621,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.844859412916428,
+        "height_km": 27.71790399379924,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.25,
+              31.0
+            ],
+            [
+              -99.0,
+              31.0
+            ],
+            [
+              -99.0,
+              31.25
+            ],
+            [
+              -99.25,
+              31.25
+            ],
+            [
+              -99.25,
+              31.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R02_C01",
+        "latitude_deg": 31.125,
+        "longitude_deg": -99.125,
+        "population": 366.9245702500057,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.25,
+        "south_deg": 31.0,
+        "east_deg": -99.0,
+        "north_deg": 31.25,
+        "area_km2": 660.9293457648621,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.844859412916428,
+        "height_km": 27.71790399379924,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.0,
+              31.0
+            ],
+            [
+              -98.75,
+              31.0
+            ],
+            [
+              -98.75,
+              31.25
+            ],
+            [
+              -99.0,
+              31.25
+            ],
+            [
+              -99.0,
+              31.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R02_C02",
+        "latitude_deg": 31.125,
+        "longitude_deg": -98.875,
+        "population": 918.6827040566033,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.0,
+        "south_deg": 31.0,
+        "east_deg": -98.75,
+        "north_deg": 31.25,
+        "area_km2": 660.9293457648621,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.844859412916428,
+        "height_km": 27.71790399379924,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -98.75,
+              31.0
+            ],
+            [
+              -98.5,
+              31.0
+            ],
+            [
+              -98.5,
+              31.25
+            ],
+            [
+              -98.75,
+              31.25
+            ],
+            [
+              -98.75,
+              31.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R02_C03",
+        "latitude_deg": 31.125,
+        "longitude_deg": -98.625,
+        "population": 3405.3742850538893,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -98.75,
+        "south_deg": 31.0,
+        "east_deg": -98.5,
+        "north_deg": 31.25,
+        "area_km2": 660.9293457648621,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.844859412916428,
+        "height_km": 27.71790399379924,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.5,
+              31.25
+            ],
+            [
+              -99.25,
+              31.25
+            ],
+            [
+              -99.25,
+              31.5
+            ],
+            [
+              -99.5,
+              31.5
+            ],
+            [
+              -99.5,
+              31.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R03_C00",
+        "latitude_deg": 31.375,
+        "longitude_deg": -99.375,
+        "population": 288.12205218094283,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.5,
+        "south_deg": 31.25,
+        "east_deg": -99.25,
+        "north_deg": 31.5,
+        "area_km2": 659.2159025191193,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.782116617087006,
+        "height_km": 27.718983181945703,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.25,
+              31.25
+            ],
+            [
+              -99.0,
+              31.25
+            ],
+            [
+              -99.0,
+              31.5
+            ],
+            [
+              -99.25,
+              31.5
+            ],
+            [
+              -99.25,
+              31.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R03_C01",
+        "latitude_deg": 31.375,
+        "longitude_deg": -99.125,
+        "population": 548.9633792257038,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.25,
+        "south_deg": 31.25,
+        "east_deg": -99.0,
+        "north_deg": 31.5,
+        "area_km2": 659.2159025191193,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.782116617087006,
+        "height_km": 27.718983181945703,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.0,
+              31.25
+            ],
+            [
+              -98.75,
+              31.25
+            ],
+            [
+              -98.75,
+              31.5
+            ],
+            [
+              -99.0,
+              31.5
+            ],
+            [
+              -99.0,
+              31.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R03_C02",
+        "latitude_deg": 31.375,
+        "longitude_deg": -98.875,
+        "population": 924.9201752629926,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -99.0,
+        "south_deg": 31.25,
+        "east_deg": -98.75,
+        "north_deg": 31.5,
+        "area_km2": 659.2159025191193,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.782116617087006,
+        "height_km": 27.718983181945703,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -98.75,
+              31.25
+            ],
+            [
+              -98.5,
+              31.25
+            ],
+            [
+              -98.5,
+              31.5
+            ],
+            [
+              -98.75,
+              31.5
+            ],
+            [
+              -98.75,
+              31.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "TX_example_R03_C03",
+        "latitude_deg": 31.375,
+        "longitude_deg": -98.625,
+        "population": 2764.048643201768,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "America/Chicago",
+        "profile_id": "residential",
+        "study_area_id": "TX_example",
+        "west_deg": -98.75,
+        "south_deg": 31.25,
+        "east_deg": -98.5,
+        "north_deg": 31.5,
+        "area_km2": 659.2159025191193,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 23.782116617087006,
+        "height_km": 27.718983181945703,
+        "country_raster": "USA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.5,
+              47.5
+            ],
+            [
+              1.75,
+              47.5
+            ],
+            [
+              1.75,
+              47.75
+            ],
+            [
+              1.5,
+              47.75
+            ],
+            [
+              1.5,
+              47.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R00_C00",
+        "latitude_deg": 47.625,
+        "longitude_deg": 1.625,
+        "population": 21462.833631257417,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 1.5,
+        "south_deg": 47.5,
+        "east_deg": 1.75,
+        "north_deg": 47.75,
+        "area_km2": 522.3129440183105,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.791130345696494,
+        "height_km": 27.7957558651152,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.75,
+              47.5
+            ],
+            [
+              2.0,
+              47.5
+            ],
+            [
+              2.0,
+              47.75
+            ],
+            [
+              1.75,
+              47.75
+            ],
+            [
+              1.75,
+              47.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R00_C01",
+        "latitude_deg": 47.625,
+        "longitude_deg": 1.875,
+        "population": 15367.191781932517,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 1.75,
+        "south_deg": 47.5,
+        "east_deg": 2.0,
+        "north_deg": 47.75,
+        "area_km2": 522.3129440183105,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.791130345696494,
+        "height_km": 27.7957558651152,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.0,
+              47.5
+            ],
+            [
+              2.25,
+              47.5
+            ],
+            [
+              2.25,
+              47.75
+            ],
+            [
+              2.0,
+              47.75
+            ],
+            [
+              2.0,
+              47.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R00_C02",
+        "latitude_deg": 47.625,
+        "longitude_deg": 2.125,
+        "population": 14447.44846569503,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 2.0,
+        "south_deg": 47.5,
+        "east_deg": 2.25,
+        "north_deg": 47.75,
+        "area_km2": 522.3129440183105,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.791130345696494,
+        "height_km": 27.7957558651152,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.25,
+              47.5
+            ],
+            [
+              2.5,
+              47.5
+            ],
+            [
+              2.5,
+              47.75
+            ],
+            [
+              2.25,
+              47.75
+            ],
+            [
+              2.25,
+              47.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R00_C03",
+        "latitude_deg": 47.625,
+        "longitude_deg": 2.375,
+        "population": 10921.062694715107,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 2.25,
+        "south_deg": 47.5,
+        "east_deg": 2.5,
+        "north_deg": 47.75,
+        "area_km2": 522.3129440183105,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.791130345696494,
+        "height_km": 27.7957558651152,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.5,
+              47.75
+            ],
+            [
+              1.75,
+              47.75
+            ],
+            [
+              1.75,
+              48.0
+            ],
+            [
+              1.5,
+              48.0
+            ],
+            [
+              1.5,
+              47.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R01_C00",
+        "latitude_deg": 47.875,
+        "longitude_deg": 1.625,
+        "population": 38705.46737164751,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 1.5,
+        "south_deg": 47.75,
+        "east_deg": 1.75,
+        "north_deg": 48.0,
+        "area_km2": 519.8402746234893,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.70135339013626,
+        "height_km": 27.79697260047506,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.75,
+              47.75
+            ],
+            [
+              2.0,
+              47.75
+            ],
+            [
+              2.0,
+              48.0
+            ],
+            [
+              1.75,
+              48.0
+            ],
+            [
+              1.75,
+              47.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R01_C01",
+        "latitude_deg": 47.875,
+        "longitude_deg": 1.875,
+        "population": 272172.8757372018,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 1.75,
+        "south_deg": 47.75,
+        "east_deg": 2.0,
+        "north_deg": 48.0,
+        "area_km2": 519.8402746234893,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.70135339013626,
+        "height_km": 27.79697260047506,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.0,
+              47.75
+            ],
+            [
+              2.25,
+              47.75
+            ],
+            [
+              2.25,
+              48.0
+            ],
+            [
+              2.0,
+              48.0
+            ],
+            [
+              2.0,
+              47.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R01_C02",
+        "latitude_deg": 47.875,
+        "longitude_deg": 2.125,
+        "population": 63466.213326128025,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 2.0,
+        "south_deg": 47.75,
+        "east_deg": 2.25,
+        "north_deg": 48.0,
+        "area_km2": 519.8402746234893,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.70135339013626,
+        "height_km": 27.79697260047506,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.25,
+              47.75
+            ],
+            [
+              2.5,
+              47.75
+            ],
+            [
+              2.5,
+              48.0
+            ],
+            [
+              2.25,
+              48.0
+            ],
+            [
+              2.25,
+              47.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R01_C03",
+        "latitude_deg": 47.875,
+        "longitude_deg": 2.375,
+        "population": 30310.570176428955,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 2.25,
+        "south_deg": 47.75,
+        "east_deg": 2.5,
+        "north_deg": 48.0,
+        "area_km2": 519.8402746234893,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.70135339013626,
+        "height_km": 27.79697260047506,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.5,
+              48.0
+            ],
+            [
+              1.75,
+              48.0
+            ],
+            [
+              1.75,
+              48.25
+            ],
+            [
+              1.5,
+              48.25
+            ],
+            [
+              1.5,
+              48.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R02_C00",
+        "latitude_deg": 48.125,
+        "longitude_deg": 1.625,
+        "population": 12383.283304473374,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 1.5,
+        "south_deg": 48.0,
+        "east_deg": 1.75,
+        "north_deg": 48.25,
+        "area_km2": 517.3573916956025,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.61121752872969,
+        "height_km": 27.798188355776567,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.75,
+              48.0
+            ],
+            [
+              2.0,
+              48.0
+            ],
+            [
+              2.0,
+              48.25
+            ],
+            [
+              1.75,
+              48.25
+            ],
+            [
+              1.75,
+              48.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R02_C01",
+        "latitude_deg": 48.125,
+        "longitude_deg": 1.875,
+        "population": 16861.048973584227,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 1.75,
+        "south_deg": 48.0,
+        "east_deg": 2.0,
+        "north_deg": 48.25,
+        "area_km2": 517.3573916956025,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.61121752872969,
+        "height_km": 27.798188355776567,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.0,
+              48.0
+            ],
+            [
+              2.25,
+              48.0
+            ],
+            [
+              2.25,
+              48.25
+            ],
+            [
+              2.0,
+              48.25
+            ],
+            [
+              2.0,
+              48.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R02_C02",
+        "latitude_deg": 48.125,
+        "longitude_deg": 2.125,
+        "population": 27027.171740965423,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 2.0,
+        "south_deg": 48.0,
+        "east_deg": 2.25,
+        "north_deg": 48.25,
+        "area_km2": 517.3573916956025,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.61121752872969,
+        "height_km": 27.798188355776567,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.25,
+              48.0
+            ],
+            [
+              2.5,
+              48.0
+            ],
+            [
+              2.5,
+              48.25
+            ],
+            [
+              2.25,
+              48.25
+            ],
+            [
+              2.25,
+              48.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R02_C03",
+        "latitude_deg": 48.125,
+        "longitude_deg": 2.375,
+        "population": 31699.975819481126,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 2.25,
+        "south_deg": 48.0,
+        "east_deg": 2.5,
+        "north_deg": 48.25,
+        "area_km2": 517.3573916956025,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.61121752872969,
+        "height_km": 27.798188355776567,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.5,
+              48.25
+            ],
+            [
+              1.75,
+              48.25
+            ],
+            [
+              1.75,
+              48.5
+            ],
+            [
+              1.5,
+              48.5
+            ],
+            [
+              1.5,
+              48.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R03_C00",
+        "latitude_deg": 48.375,
+        "longitude_deg": 1.625,
+        "population": 46335.675524206585,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 1.5,
+        "south_deg": 48.25,
+        "east_deg": 1.75,
+        "north_deg": 48.5,
+        "area_km2": 514.8643394094544,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.520724449893336,
+        "height_km": 27.799403038194274,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              1.75,
+              48.25
+            ],
+            [
+              2.0,
+              48.25
+            ],
+            [
+              2.0,
+              48.5
+            ],
+            [
+              1.75,
+              48.5
+            ],
+            [
+              1.75,
+              48.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R03_C01",
+        "latitude_deg": 48.375,
+        "longitude_deg": 1.875,
+        "population": 23747.38917887558,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 1.75,
+        "south_deg": 48.25,
+        "east_deg": 2.0,
+        "north_deg": 48.5,
+        "area_km2": 514.8643394094544,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.520724449893336,
+        "height_km": 27.799403038194274,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.0,
+              48.25
+            ],
+            [
+              2.25,
+              48.25
+            ],
+            [
+              2.25,
+              48.5
+            ],
+            [
+              2.0,
+              48.5
+            ],
+            [
+              2.0,
+              48.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R03_C02",
+        "latitude_deg": 48.375,
+        "longitude_deg": 2.125,
+        "population": 55339.74056966392,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 2.0,
+        "south_deg": 48.25,
+        "east_deg": 2.25,
+        "north_deg": 48.5,
+        "area_km2": 514.8643394094544,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.520724449893336,
+        "height_km": 27.799403038194274,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              2.25,
+              48.25
+            ],
+            [
+              2.5,
+              48.25
+            ],
+            [
+              2.5,
+              48.5
+            ],
+            [
+              2.25,
+              48.5
+            ],
+            [
+              2.25,
+              48.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "FR_example_R03_C03",
+        "latitude_deg": 48.375,
+        "longitude_deg": 2.375,
+        "population": 48193.973613218914,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Europe/Paris",
+        "profile_id": "residential",
+        "study_area_id": "FR_example",
+        "west_deg": 2.25,
+        "south_deg": 48.25,
+        "east_deg": 2.5,
+        "north_deg": 48.5,
+        "area_km2": 514.8643394094544,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 18.520724449893336,
+        "height_km": 27.799403038194274,
+        "country_raster": "FRA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              138.5,
+              35.5
+            ],
+            [
+              138.75,
+              35.5
+            ],
+            [
+              138.75,
+              35.75
+            ],
+            [
+              138.5,
+              35.75
+            ],
+            [
+              138.5,
+              35.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R00_C00",
+        "latitude_deg": 35.625,
+        "longitude_deg": 138.625,
+        "population": 418315.80932906165,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 138.5,
+        "south_deg": 35.5,
+        "east_deg": 138.75,
+        "north_deg": 35.75,
+        "area_km2": 628.1865847770385,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.647147191999565,
+        "height_km": 27.738016250248396,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              138.75,
+              35.5
+            ],
+            [
+              139.0,
+              35.5
+            ],
+            [
+              139.0,
+              35.75
+            ],
+            [
+              138.75,
+              35.75
+            ],
+            [
+              138.75,
+              35.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R00_C01",
+        "latitude_deg": 35.625,
+        "longitude_deg": 138.875,
+        "population": 77227.03327590782,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 138.75,
+        "south_deg": 35.5,
+        "east_deg": 139.0,
+        "north_deg": 35.75,
+        "area_km2": 628.1865847770385,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.647147191999565,
+        "height_km": 27.738016250248396,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.0,
+              35.5
+            ],
+            [
+              139.25,
+              35.5
+            ],
+            [
+              139.25,
+              35.75
+            ],
+            [
+              139.0,
+              35.75
+            ],
+            [
+              139.0,
+              35.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R00_C02",
+        "latitude_deg": 35.625,
+        "longitude_deg": 139.125,
+        "population": 128912.23424890854,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 139.0,
+        "south_deg": 35.5,
+        "east_deg": 139.25,
+        "north_deg": 35.75,
+        "area_km2": 628.1865847770385,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.647147191999565,
+        "height_km": 27.738016250248396,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.25,
+              35.5
+            ],
+            [
+              139.5,
+              35.5
+            ],
+            [
+              139.5,
+              35.75
+            ],
+            [
+              139.25,
+              35.75
+            ],
+            [
+              139.25,
+              35.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R00_C03",
+        "latitude_deg": 35.625,
+        "longitude_deg": 139.375,
+        "population": 3645956.537031856,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 139.25,
+        "south_deg": 35.5,
+        "east_deg": 139.5,
+        "north_deg": 35.75,
+        "area_km2": 628.1865847770385,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.647147191999565,
+        "height_km": 27.738016250248396,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              138.5,
+              35.75
+            ],
+            [
+              138.75,
+              35.75
+            ],
+            [
+              138.75,
+              36.0
+            ],
+            [
+              138.5,
+              36.0
+            ],
+            [
+              138.5,
+              35.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R01_C00",
+        "latitude_deg": 35.875,
+        "longitude_deg": 138.625,
+        "population": 12526.743229231248,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 138.5,
+        "south_deg": 35.75,
+        "east_deg": 138.75,
+        "north_deg": 36.0,
+        "area_km2": 626.2512123571624,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.576434025298106,
+        "height_km": 27.739171433343966,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              138.75,
+              35.75
+            ],
+            [
+              139.0,
+              35.75
+            ],
+            [
+              139.0,
+              36.0
+            ],
+            [
+              138.75,
+              36.0
+            ],
+            [
+              138.75,
+              35.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R01_C01",
+        "latitude_deg": 35.875,
+        "longitude_deg": 138.875,
+        "population": 12920.131809944896,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 138.75,
+        "south_deg": 35.75,
+        "east_deg": 139.0,
+        "north_deg": 36.0,
+        "area_km2": 626.2512123571624,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.576434025298106,
+        "height_km": 27.739171433343966,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.0,
+              35.75
+            ],
+            [
+              139.25,
+              35.75
+            ],
+            [
+              139.25,
+              36.0
+            ],
+            [
+              139.0,
+              36.0
+            ],
+            [
+              139.0,
+              35.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R01_C02",
+        "latitude_deg": 35.875,
+        "longitude_deg": 139.125,
+        "population": 92074.8012847153,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 139.0,
+        "south_deg": 35.75,
+        "east_deg": 139.25,
+        "north_deg": 36.0,
+        "area_km2": 626.2512123571624,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.576434025298106,
+        "height_km": 27.739171433343966,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.25,
+              35.75
+            ],
+            [
+              139.5,
+              35.75
+            ],
+            [
+              139.5,
+              36.0
+            ],
+            [
+              139.25,
+              36.0
+            ],
+            [
+              139.25,
+              35.75
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R01_C03",
+        "latitude_deg": 35.875,
+        "longitude_deg": 139.375,
+        "population": 1694159.3417200095,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 139.25,
+        "south_deg": 35.75,
+        "east_deg": 139.5,
+        "north_deg": 36.0,
+        "area_km2": 626.2512123571624,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.576434025298106,
+        "height_km": 27.739171433343966,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              138.5,
+              36.0
+            ],
+            [
+              138.75,
+              36.0
+            ],
+            [
+              138.75,
+              36.25
+            ],
+            [
+              138.5,
+              36.25
+            ],
+            [
+              138.5,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R02_C00",
+        "latitude_deg": 36.125,
+        "longitude_deg": 138.625,
+        "population": 16892.883705184344,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 138.5,
+        "south_deg": 36.0,
+        "east_deg": 138.75,
+        "north_deg": 36.25,
+        "area_km2": 624.3038003894959,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.50528997151241,
+        "height_km": 27.740330025953945,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              138.75,
+              36.0
+            ],
+            [
+              139.0,
+              36.0
+            ],
+            [
+              139.0,
+              36.25
+            ],
+            [
+              138.75,
+              36.25
+            ],
+            [
+              138.75,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R02_C01",
+        "latitude_deg": 36.125,
+        "longitude_deg": 138.875,
+        "population": 49958.719709326775,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 138.75,
+        "south_deg": 36.0,
+        "east_deg": 139.0,
+        "north_deg": 36.25,
+        "area_km2": 624.3038003894959,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.50528997151241,
+        "height_km": 27.740330025953945,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.0,
+              36.0
+            ],
+            [
+              139.25,
+              36.0
+            ],
+            [
+              139.25,
+              36.25
+            ],
+            [
+              139.0,
+              36.25
+            ],
+            [
+              139.0,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R02_C02",
+        "latitude_deg": 36.125,
+        "longitude_deg": 139.125,
+        "population": 290389.68523071765,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 139.0,
+        "south_deg": 36.0,
+        "east_deg": 139.25,
+        "north_deg": 36.25,
+        "area_km2": 624.3038003894959,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.50528997151241,
+        "height_km": 27.740330025953945,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.25,
+              36.0
+            ],
+            [
+              139.5,
+              36.0
+            ],
+            [
+              139.5,
+              36.25
+            ],
+            [
+              139.25,
+              36.25
+            ],
+            [
+              139.25,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R02_C03",
+        "latitude_deg": 36.125,
+        "longitude_deg": 139.375,
+        "population": 682871.0007580707,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 139.25,
+        "south_deg": 36.0,
+        "east_deg": 139.5,
+        "north_deg": 36.25,
+        "area_km2": 624.3038003894959,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.50528997151241,
+        "height_km": 27.740330025953945,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              138.5,
+              36.25
+            ],
+            [
+              138.75,
+              36.25
+            ],
+            [
+              138.75,
+              36.5
+            ],
+            [
+              138.5,
+              36.5
+            ],
+            [
+              138.5,
+              36.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R03_C00",
+        "latitude_deg": 36.375,
+        "longitude_deg": 138.625,
+        "population": 47532.992292855175,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 138.5,
+        "south_deg": 36.25,
+        "east_deg": 138.75,
+        "north_deg": 36.5,
+        "area_km2": 622.3443810326386,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.43371634081117,
+        "height_km": 27.741491940541344,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              138.75,
+              36.25
+            ],
+            [
+              139.0,
+              36.25
+            ],
+            [
+              139.0,
+              36.5
+            ],
+            [
+              138.75,
+              36.5
+            ],
+            [
+              138.75,
+              36.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R03_C01",
+        "latitude_deg": 36.375,
+        "longitude_deg": 138.875,
+        "population": 249288.4431806082,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 138.75,
+        "south_deg": 36.25,
+        "east_deg": 139.0,
+        "north_deg": 36.5,
+        "area_km2": 622.3443810326386,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.43371634081117,
+        "height_km": 27.741491940541344,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.0,
+              36.25
+            ],
+            [
+              139.25,
+              36.25
+            ],
+            [
+              139.25,
+              36.5
+            ],
+            [
+              139.0,
+              36.5
+            ],
+            [
+              139.0,
+              36.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R03_C02",
+        "latitude_deg": 36.375,
+        "longitude_deg": 139.125,
+        "population": 877198.0098423811,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 139.0,
+        "south_deg": 36.25,
+        "east_deg": 139.25,
+        "north_deg": 36.5,
+        "area_km2": 622.3443810326386,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.43371634081117,
+        "height_km": 27.741491940541344,
+        "country_raster": "JPN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              139.25,
+              36.25
+            ],
+            [
+              139.5,
+              36.25
+            ],
+            [
+              139.5,
+              36.5
+            ],
+            [
+              139.25,
+              36.5
+            ],
+            [
+              139.25,
+              36.25
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "JP_example_R03_C03",
+        "latitude_deg": 36.375,
+        "longitude_deg": 139.375,
+        "population": 560344.192130437,
+        "terminals_per_person": 0.01,
+        "active_fraction": 0.1,
+        "user_ul_mbps": 2,
+        "timezone_id": "Asia/Tokyo",
+        "profile_id": "residential",
+        "study_area_id": "JP_example",
+        "west_deg": 139.25,
+        "south_deg": 36.25,
+        "east_deg": 139.5,
+        "north_deg": 36.5,
+        "area_km2": 622.3443810326386,
+        "population_coverage_fraction": 1.0,
+        "population_year": 2020,
+        "width_km": 22.43371634081117,
+        "height_km": 27.741491940541344,
+        "country_raster": "JPN"
+      }
+    }
+  ]
+}

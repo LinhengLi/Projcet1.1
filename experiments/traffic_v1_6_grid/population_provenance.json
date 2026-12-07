@@ -1,0 +1,108 @@
+{
+  "dataset": "WorldPop 2020 UN-adjusted aggregated 30 arc-second population count",
+  "units": "people per pixel",
+  "year": 2020,
+  "license": "CC BY 4.0",
+  "metadata_url": "https://hub.worldpop.org/geodata/listing?id=75",
+  "files": [
+    {
+      "country": "USA",
+      "file": "usa_ppp_2020_1km_Aggregated_UNadj.tif",
+      "url": "https://data.worldpop.org/GIS/Population/Global_2000_2020_1km_UNadj/2020/USA/usa_ppp_2020_1km_Aggregated_UNadj.tif",
+      "bytes": 51821771,
+      "sha256": "0b75ab7c839bfa81439fafa204f0fba930f15467993c574694be98831fcafb94",
+      "retrieved_utc": "2026-11-29T13:47:05.099939+00:00"
+    },
+    {
+      "country": "FRA",
+      "file": "fra_ppp_2020_1km_Aggregated_UNadj.tif",
+      "url": "https://data.worldpop.org/GIS/Population/Global_2000_2020_1km_UNadj/2020/FRA/fra_ppp_2020_1km_Aggregated_UNadj.tif",
+      "bytes": 4370686,
+      "sha256": "98cb1452580a7ecfa0cb9d62ea68357b3fa727f8e3ffa9b40c18c8492b4cb388",
+      "retrieved_utc": "2026-11-29T13:47:05.103621+00:00"
+    },
+    {
+      "country": "JPN",
+      "file": "jpn_ppp_2020_1km_Aggregated_UNadj.tif",
+      "url": "https://data.worldpop.org/GIS/Population/Global_2000_2020_1km_UNadj/2020/JPN/jpn_ppp_2020_1km_Aggregated_UNadj.tif",
+      "bytes": 2827654,
+      "sha256": "7bfe9507f196efac3226fb9a9efaad7ae0e37742b2196faaac4803db3bd1e8ee",
+      "retrieved_utc": "2026-11-29T13:47:05.106152+00:00"
+    }
+  ],
+  "study_areas": [
+    {
+      "study_area_id": "CA_example",
+      "west_deg": -118,
+      "south_deg": 34,
+      "east_deg": -117,
+      "north_deg": 35,
+      "area_km2": 10187.812624137025,
+      "population": 3068367.0412792168,
+      "population_coverage_fraction": 1.0,
+      "cell_count": 16,
+      "partition_residual_people": 0.0,
+      "raster_resolution_deg": [
+        0.0083333333,
+        0.0083333333
+      ],
+      "raster_crs": "EPSG:4326"
+    },
+    {
+      "study_area_id": "TX_example",
+      "west_deg": -99.5,
+      "south_deg": 30.5,
+      "east_deg": -98.5,
+      "north_deg": 31.5,
+      "area_km2": 10588.37531020398,
+      "population": 26908.03933621445,
+      "population_coverage_fraction": 1.0,
+      "cell_count": 16,
+      "partition_residual_people": 3.637978807091713e-12,
+      "raster_resolution_deg": [
+        0.0083333333,
+        0.0083333333
+      ],
+      "raster_crs": "EPSG:4326"
+    },
+    {
+      "study_area_id": "FR_example",
+      "west_deg": 1.5,
+      "south_deg": 47.5,
+      "east_deg": 2.5,
+      "north_deg": 48.5,
+      "area_km2": 8297.499798987428,
+      "population": 728441.9219094755,
+      "population_coverage_fraction": 1.0,
+      "cell_count": 16,
+      "partition_residual_people": -1.1641532182693481e-10,
+      "raster_resolution_deg": [
+        0.0083333333,
+        0.0083333333
+      ],
+      "raster_crs": "EPSG:4326"
+    },
+    {
+      "study_area_id": "JP_example",
+      "west_deg": 138.5,
+      "south_deg": 35.5,
+      "east_deg": 139.5,
+      "north_deg": 36.5,
+      "area_km2": 10004.343914225345,
+      "population": 8856568.558779215,
+      "population_coverage_fraction": 1.0,
+      "cell_count": 16,
+      "partition_residual_people": 0.0,
+      "raster_resolution_deg": [
+        0.0083333333,
+        0.0083333333
+      ],
+      "raster_crs": "EPSG:4326"
+    }
+  ],
+  "grid_step_deg": 0.25,
+  "aggregation": "Sum people per source pixel; fractional overlap weighted by spherical strip area; no density multiplication. Nodata excluded and valid area share reported.",
+  "area_method": "WGS84 ellipsoidal geodesic quadrilateral through cell corners, pyproj.Geod",
+  "pixel_fraction_assumption": "Population uniform within each partly intersected source pixel",
+  "reference_year_note": "2020 population estimates held fixed for the 2026 orbital scenario"
+}
